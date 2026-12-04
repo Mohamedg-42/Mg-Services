@@ -9,30 +9,13 @@ export function Brand() {
       href="#accueil"
       aria-label={`${businessInfo.name}, accueil`}
     >
-      <svg
-        className="brand-logo"
-        viewBox="0 0 40 40"
-        fill="none"
-        aria-hidden="true"
-      >
-        <path
-          d="M0 10C0 4.477 4.477 0 10 0H32L40 8V30C40 35.523 35.523 40 30 40H10C4.477 40 0 35.523 0 30V10Z"
-          fill="#0C141D"
-        />
-        <path
-          d="M8.5 27V13H12.2L16 19.6L19.8 13H23.5V27H20.1V18.8L16.7 24.4H15.3L11.9 18.8V27H8.5Z"
-          fill="#FFFFFF"
-        />
-        <path
-          d="M31.5 16.5C30.4 15.6 29.2 15.2 27.9 15.2C25.5 15.2 23.8 17 23.8 20C23.8 23 25.5 24.7 28 24.7C29.4 24.7 30.5 24.2 31.1 23.4V21.3H27.7V18.8H34.2V24.6C32.8 26.3 30.6 27.3 27.8 27.3C23.5 27.3 20.4 24.4 20.4 20C20.4 15.6 23.5 12.7 27.9 12.7C30.3 12.7 32.3 13.5 33.7 14.9L31.5 16.5Z"
-          fill="#34D399"
-        />
-        <path d="M32 0L40 8H32V0Z" fill="#059669" />
-      </svg>
-      <span className="brand-name">
-        <strong>{businessInfo.name}</strong>
-        <small>{businessInfo.tagline}</small>
-      </span>
+      <img
+        className="brand-logo-img"
+        src="/logo-horizontal.png"
+        alt="MG SERVICES, nettoyage, entretien et peinture"
+        width={176}
+        height={44}
+      />
     </a>
   );
 }
