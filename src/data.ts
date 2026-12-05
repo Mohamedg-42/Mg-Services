@@ -19,7 +19,7 @@ export const businessInfo = {
   name: "MG SERVICES",
   tagline: "Nettoyage, entretien et peinture",
   phone: "05 02 91 21 16",
-  whatsapp: "+2250502912116",
+  whatsapp: "+2250501912269",
   email: "",
   address: "Abidjan, Côte d'Ivoire",
   serviceArea: "Abidjan et ses communes",
