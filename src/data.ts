@@ -18,7 +18,7 @@ export interface GalleryItem {
 export const businessInfo = {
   name: "MG SERVICES",
   tagline: "Nettoyage, entretien et peinture",
-  phone: "05 02 91 21 16",
+  phone: "05 01 91 22 69",
   whatsapp: "+2250501912269",
   email: "",
   address: "Abidjan, Côte d'Ivoire",
@@ -96,7 +96,7 @@ export const processSteps = [
   {
     step: "1",
     title: "Prise de contact",
-    text: "Contactez-nous par téléphone au 05 02 91 21 16 ou sur WhatsApp en indiquant la prestation souhaitée et le lieu.",
+    text: "Contactez-nous par téléphone au 05 01 91 22 69 ou sur WhatsApp en indiquant la prestation souhaitée et le lieu.",
   },
   {
     step: "2",
